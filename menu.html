@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Maison menu</title>
-<link rel="icon" href="logo.png"><meta name="theme-color" content="#2b4278">
+<title>Maison du café · Menu</title>
+<link rel="icon" href="emblem.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#2b4278">
 <meta name="claude:search" content="Digital café and bistro menu with breakfast, lunch and dinner, and drinks. Guests jump between sections, filter by diet or allergen, save a list to show the waiter, and switch to an evening theme.">
-<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cardo:ital,wght@0,400;0,700;1,400&family=Parisienne&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fbf1e0;--card:#fffaf0;--ink:#2b4278;--gold:#7a5b20;--line:#be9b5f;--soft:#be9b5f40;--mute:#555f78;--fill:#2b4278;--on:#fbf1e0;--warn:#f0dcb4;--band:#f1dfbd;--top:96px;color-scheme:light}
 :root[data-theme="dark"]{--bg:#0d152b;--card:#16213f;--ink:#f3ead8;--gold:#dcb977;--line:#8d7443;--soft:#8d744355;--mute:#b9bfd1;--fill:#dcb977;--on:#0d152b;--warn:#3a3120;--band:#16213f;color-scheme:dark}
@@ -17,12 +17,12 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .row{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:6px 10px}
 .row img{width:36px;height:36px;border-radius:50%;flex:none}
 #nav{flex:1;display:flex;justify-content:center;gap:2px;min-width:0}
-#nav button{border:0;font-weight:500;font-size:13px;padding:9px;white-space:nowrap}
+#nav button{border:0;font-weight:500;font-size:13px;padding:11px 9px;white-space:nowrap}
 #nav button[aria-pressed=true]{background:var(--fill);color:var(--on)}
 #fbtn{font-size:13px}
 .sub{padding-top:0}
 #jump{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0}
-#jump button{font:italic 15px Cardo,serif;white-space:nowrap;border-color:var(--soft);padding:4px 12px}
+#jump button{font:italic 15px Cardo,serif;white-space:nowrap;border-color:var(--soft);padding:9px 13px}
 #mode{flex:none;width:34px;height:34px;padding:0}
 .hello{text-align:center;margin:10px 0 0;font:italic 15px Cardo,serif;color:var(--mute)}
 .kind{text-align:center;margin:0;color:var(--gold);font-size:11px;letter-spacing:.25em;text-transform:uppercase}
@@ -45,7 +45,7 @@ h3{margin:0;font:500 15.5px "DM Sans",sans-serif}.big h3{font:700 20px Cardo,ser
 .d{margin:3px 0;font:italic 16px/1.4 Cardo,serif;color:var(--mute)}
 .m{font-size:12px;color:var(--gold)}
 .chef{display:inline-block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;background:var(--fill);color:var(--on);border-radius:3px;padding:2px 7px;margin-bottom:5px}
-.add{margin-top:8px;font-size:13px;padding:5px 12px}
+.add{margin-top:8px;font-size:13px;padding:9px 15px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
 .grid article{flex-direction:column;gap:2px;padding:10px 0}.grid h3{font-size:14px}
 .grid .foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
@@ -69,8 +69,11 @@ h4{font:italic 19px Cardo,serif;margin:18px 0 0;color:var(--gold)}
 .mine{background:var(--card);border:2px solid var(--fill);border-radius:14px;padding:4px 14px 8px}
 .extra{margin-top:28px;background:var(--band);border:1px dashed var(--line);border-radius:14px;padding:4px 14px 8px}
 .tag{font:500 12px "DM Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:10px 0 2px}
-.line.sug button{width:auto;height:auto;padding:7px 12px;white-space:nowrap}
+.line.sug button{width:auto;height:auto;padding:11px 14px;white-space:nowrap}
 .mine .line:last-child,.extra .line:last-child{border:0}
+:root[data-theme="noir"]{--bg:#0e0d0c;--card:#17130f;--ink:#efe6d5;--gold:#d8b878;--line:#6f5a33;--soft:#d8b87833;--mute:#bfb49c;--fill:#d8b878;--on:#0e0d0c;--warn:#2a2316;--band:#17130f;--stripe:#3d3321;--awn:#d8b878;color-scheme:dark}
+:root[data-theme="noir"] .masthead .script,:root[data-theme="noir"] h2,:root[data-theme="noir"] h3{color:#efe6d5}
+:root[data-theme="noir"] #themes i{border-color:#6f5a33}
 :root[data-theme="blue"]{--bg:#fdfbf6;--card:#fff;--ink:#14285a;--gold:#8a6a26;--line:#c9a85c;--soft:#c9a85c38;--mute:#4f5a75;--fill:#14285a;--on:#fdfbf6;--warn:#f4ead2;--band:#f7f2e6}
 :root[data-theme="paris"]{--bg:#f7efe1;--card:#fffaf1;--ink:#1f4034;--gold:#8b2f3c;--line:#8b2f3c;--soft:#8b2f3c30;--mute:#565b50;--fill:#1f4034;--on:#f7efe1;--warn:#efdccb;--band:#efe2cc}
 :root[data-theme="blue"] section{margin-top:44px}:root[data-theme="blue"] article{padding:17px 0}
@@ -87,22 +90,71 @@ article img.ph{cursor:default;object-fit:contain;border:1px solid var(--soft)}
 :root[data-theme="blue"]{--stripe:#8fa8d0}:root[data-theme="dark"]{--stripe:#2c3c66}:root[data-theme="paris"]{--stripe:#c98d93}
 .stripes{height:34px;background:repeating-linear-gradient(90deg,transparent 0 17px,var(--stripe) 17px 51px,transparent 51px 68px);background-position:center top;opacity:.75}
 section>h2{border-block:3px double var(--stripe);padding:6px 0}
-#nav button{font-weight:700;font-size:12.5px;padding:8px 6px}#nav{gap:0;overflow:hidden}.row:first-child{gap:4px;padding-inline:8px}.row:first-child img{width:30px;height:30px}#fbtn{padding:7px 9px;font-size:12px}
+#nav button{font-weight:700;font-size:12.5px;padding:11px 6px}#nav{gap:0;overflow:hidden}.row:first-child{gap:4px;padding-inline:8px}.row:first-child img{width:30px;height:30px}#fbtn{padding:5px 9px;font-size:11.5px;line-height:1.15;max-width:84px;white-space:normal;text-align:center;flex:none}
 .vg{display:inline-grid;place-items:center;width:19px;height:19px;border:1px solid currentColor;border-radius:50%;font:700 8.5px "DM Sans",sans-serif;font-style:normal;color:var(--gold);margin-left:6px;vertical-align:2px}
 #done{background:#4a6fa5;border-color:#4a6fa5;color:#fff;font-weight:500;margin-right:8px}
 #toast{position:fixed;top:calc(var(--top) + 8px);left:50%;transform:translateX(-50%);z-index:6;background:var(--fill);color:var(--on);border-radius:99px;padding:6px 14px;font-size:13px;white-space:nowrap}
+
+/* four times of day */
+:root,:root[data-theme="light"]{--bg:#fbf1e0;--card:#fffaf0;--ink:#2b4278;--gold:#7a5b20;--line:#be9b5f;--soft:#be9b5f40;--mute:#555f78;--fill:#2b4278;--on:#fbf1e0;--warn:#f0dcb4;--band:#f1dfbd;--stripe:#a3ab78;--awn:#6f7a45}
+:root[data-theme="matin"]{--bg:#fdf8ea;--card:#fffdf6;--ink:#24406e;--gold:#806018;--line:#c6a65e;--soft:#c6a65e3d;--mute:#545f76;--fill:#2f5288;--on:#fffaf0;--warn:#f6e8bd;--band:#f7eccb;--stripe:#9dbbe0;--awn:#6e96c8}
+:root[data-theme="apero"]{--bg:#fbece2;--card:#fff6f0;--ink:#6a2430;--gold:#99492a;--line:#c98263;--soft:#c982633d;--mute:#75524f;--fill:#9c3f34;--on:#fff4ec;--warn:#f5d6c3;--band:#f6ddd0;--stripe:#dc9a8b;--awn:#b8564a}
+:root[data-theme="dark"]{--stripe:#3a4b80;--awn:#dcb977}
+.awning{height:22px;background:repeating-linear-gradient(90deg,var(--awn) 0 34px,var(--card) 34px 68px);-webkit-mask:radial-gradient(17px at 50% 0,#000 98%,#0000) 0 100%/34px 100% repeat-x,linear-gradient(#000 0 0) top/100% 8px no-repeat;mask:radial-gradient(17px 14px at 50% 8px,#000 98%,#0000) 0 0/34px 100% repeat-x,linear-gradient(#000 0 0) top/100% 9px no-repeat}
+.stripes{height:14px}
+.masthead{text-align:center;margin:12px 0 0}
+.masthead .script{font:400 34px/1.2 Parisienne,"Cardo",serif;color:var(--fill);margin:0}
+.masthead .when{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:2px 0}
+.masthead .hello{margin:2px 0 0}
+.plat{position:relative;margin:18px 0 4px;background:var(--card);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:4px;border-radius:4px;padding:14px;display:flex;gap:13px;align-items:center}
+.plat img{width:88px;height:112px;object-fit:cover;border-radius:44px 44px 6px 6px;flex:none}
+.plat div{flex:1;min-width:0}.plat .script{font:400 22px Parisienne,Cardo,serif;color:var(--gold);margin:0}
+.plat h3{font:700 18px Cardo,serif}.plat p.d{margin:2px 0}
+.plat .foot{display:flex;justify-content:space-between;align-items:center}.plat .add{margin:0}
+/* surprise */
+article{scroll-margin-top:150px}
+article.picked{outline:1px solid var(--gold);outline-offset:8px;border-radius:6px;animation:pick 1.6s ease 2}@keyframes pick{50%{box-shadow:0 0 0 6px var(--soft)}}
+#spbar{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom,0px));max-width:600px;margin:auto;z-index:5;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:italic 17px Cardo,serif;box-shadow:0 6px 20px #0006}#spbar[hidden]{display:none}#spbar>span{flex:1 1 100%}
+
+/* surprise v2 */
+body.spot main article:not(.picked){opacity:.28;filter:saturate(.6);transition:opacity .7s ease,filter .7s ease}
+main article{transition:opacity .7s ease,filter .7s ease,transform .8s cubic-bezier(.22,1,.36,1),box-shadow .8s ease}
+article.picked{outline:none;animation:none;box-shadow:0 0 0 8px var(--card),0 0 0 9px var(--gold),0 16px 44px -4px var(--gold);border-radius:6px;background:var(--card);position:relative;z-index:1}
+#spbar{display:block;opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .5s ease,transform .6s cubic-bezier(.22,1,.36,1),visibility 0s linear .5s;padding:12px 14px;gap:0}
+#spbar.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}#spbar[hidden]{display:block}
+#spbar .sk{display:block;font:600 11px 'DM Sans',system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+#spbar .sn{display:block;font:italic 21px/1.2 Cardo,serif;transition:opacity .18s ease}
+#spbar .sn.sw{opacity:0}
+#spbar .sd{display:block;font:14px/1.4 'DM Sans',system-ui,sans-serif;font-style:normal;opacity:.75;margin-top:4px;max-height:3em;overflow:hidden}
+#spbar .sa{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;transition:opacity .4s ease}#spbar.roll .sa{opacity:.35;pointer-events:none}
+@media (prefers-reduced-motion:reduce){#spbar,main article{transition:opacity .01s}}
+#surprise{display:block;margin:16px auto 0;font:italic 16px Cardo,serif;border-style:double;border-width:3px;padding:6px 18px}
+.sub-fr{display:block;text-align:center;font:400 20px Parisienne,Cardo,serif;color:var(--gold);margin:4px 0 0}
+.pair{font:italic 13.5px Cardo,serif;color:var(--gold);margin-top:4px}
+.pair button{font:12px "DM Sans",sans-serif;padding:2px 9px;margin-left:6px}
+.tell{margin:8px 8px 0 0;font:italic 14px Cardo,serif;padding:4px 12px;border-style:dashed}.tale{font:18px/1.6 Cardo,serif}.stem{display:block;margin:10px 0 4px;font-size:13px}
+:root[data-theme="noir"] h2{font:italic 500 28px "Cormorant Garamond",Cardo,serif;letter-spacing:.01em}
+:root[data-theme="noir"] h3{font:500 21px/1.2 "Cormorant Garamond",Cardo,serif;letter-spacing:.01em}
+:root[data-theme="noir"] .big h3,:root[data-theme="noir"] .plat h3{font:500 25px/1.15 "Cormorant Garamond",Cardo,serif}
+:root[data-theme="noir"] .grid h3{font-size:17px}
+:root[data-theme="noir"] .p,:root[data-theme="noir"] .pr{font-family:"Cormorant Garamond",serif;font-weight:500;color:var(--gold)}
+:root[data-theme="noir"] #jump button{font-family:"Cormorant Garamond",serif;font-size:16px}
+@media (max-width:350px){#nav button{font-size:11px;padding:8px 4px}#fbtn{font-size:10.5px;padding:5px 7px;max-width:72px}}
+.pair button{padding:9px 13px}#mode{min-width:40px;min-height:40px}.tell{padding:10px 14px}footer a{display:inline-block;padding:10px 6px}
 </style></head><body>
-<div id="top"><div class="row"><img src="logo.png" alt="Maison"><nav id="nav" aria-label="Menus"></nav><button id="fbtn" type="button" aria-expanded="false">Filter</button></div>
+<div id="top"><div class="row"><a href="index.html" aria-label="Maison du café home" style="display:flex"><img src="emblem.png" alt="Maison du café"></a><nav id="nav" aria-label="Menus"></nav><button id="fbtn" type="button" aria-expanded="false">Diet &amp; allergens</button></div>
 <div class="row sub"><div id="jump"></div><button id="mode" type="button" aria-label="Change colour theme">◐</button></div></div>
-<div class="stripes" aria-hidden="true"></div>
+<div class="awning" aria-hidden="true"></div>
 <main class="wrap">
-<p class="hello">Bienvenue, take your time.</p>
+<header class="masthead"><p class="script" id="greet">Bienvenue</p><p class="when" id="when"></p><p class="hello">Welcome, take your time.</p></header>
 <div id="filters" hidden><p class="lab">Show only</p><div class="chips" id="show"></div><p class="lab">I need to avoid</p><div class="chips" id="avoid"></div><button id="done" type="button">Done</button><button id="clear" type="button">Clear all filters</button></div>
-<p id="warn" hidden>Dishes that list or may contain what you chose are hidden, along with dishes we have not checked. This is a guide only and kitchen cross-contact is possible. Please tell your server about your allergy before ordering.</p>
+<p id="warn" hidden>Dishes that list or may contain what you chose are hidden, along with dishes without allergen details. Allergen details are confirmed by our kitchen, but cross-contact is possible, so please tell your server about your allergy before ordering.</p>
+<div id="plat"></div>
+<button id="surprise" type="button">⚜ Surprise me</button>
 <div id="main"><p>Loading the menu…</p></div>
-<footer>⚜ Maison Signature · V vegetarian · VG vegan<br>Allergen notes are a guide. Please tell your server about any allergy before ordering.<br><a href="index.html#find" style="color:inherit">Find us</a></footer></main>
+<footer>⚜ Maison Signature · V vegetarian · VG vegan<br>Allergen details are confirmed by our kitchen. Please still tell your server about any allergy before ordering.<br><a href="index.html" style="color:inherit">Maison home</a> · <a href="index.html#fleurs" style="color:inherit">Fleur ⚜ Paradis</a> · <a href="index.html#find" style="color:inherit">Find us</a></footer></main>
 <div class="stripes" aria-hidden="true"></div>
-<div id="toast" role="status" hidden></div>
+<div id="toast" role="status" hidden></div><div id="spbar" role="status" hidden></div>
 <button id="listbar" type="button" hidden></button>
 <div id="nudge" role="status" hidden></div>
 <div id="sheet" class="sheet" hidden><div class="box" id="box" role="dialog" aria-modal="true"></div></div>
@@ -117,11 +169,20 @@ let DATA,current,list=load('maison-list',{}),all={},meta={};
 const only=new Set(),avoid=new Set();
 const TESTS={'Vegetarian':i=>i.diet==='V'||i.diet==='VG','Vegan':i=>i.diet==='VG','Maison Signatures':i=>i.favourite,"Chef's picks":i=>i.chef};
 const passes=i=>[...only].every(k=>TESTS[k](i))&&(!avoid.size||(!i.unchecked&&![...i.allergens,...(i.mayContain||[])].some(a=>avoid.has(a))));
-const THEMES=[['light','Maison Warm','#fbf1e0'],['blue','Maison Blue','#14285a'],['dark','Evening','#0d152b'],['paris','Parisian','#8b2f3c']];
-function theme(t){if(!THEMES.some(x=>x[0]===t))t='light';document.documentElement.dataset.theme=t;}
-const hour=new Date().getHours();
+const THEMES=[['noir','Maison Noir'],['matin','Morning'],['light','Lunch'],['apero','Golden hour'],['dark','Dinner']];
+// Times of day (Nairobi). Change "from" to move when a look starts.
+const DAY=[
+ {from:0,theme:'matin',menu:'breakfast',greet:'Good morning',when:'Breakfast'},
+ {from:12,theme:'light',menu:'lunch',greet:'Good afternoon',when:'Lunch'},
+ {from:16,theme:'apero',menu:'drinks',greet:'Good evening',when:'Golden hour'},
+ {from:18,theme:'dark',menu:'lunch',greet:'Good evening',when:'Dinner'}];
+const hour=(()=>{const q=new URLSearchParams(location.search).get('hour');if(q!==null&&q!=='')return Number(q);try{return Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',hour:'2-digit',hourCycle:'h23'}).format(new Date()))}catch(e){return new Date().getHours()}})();
+const NOW=[...DAY].reverse().find(d=>hour>=d.from)||DAY[0];
+function theme(t){if(!THEMES.some(x=>x[0]===t))t=NOW.theme;document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--fill').trim()}
+let picked=null;try{picked=sessionStorage.getItem('maison-look')}catch(e){}
+theme(picked||'noir');id('greet').textContent=NOW.greet;id('when').textContent=NOW.when;
 let toast;
-id('mode').onclick=()=>{const at=THEMES.findIndex(x=>x[0]===document.documentElement.dataset.theme),[t,name]=THEMES[(at+1)%THEMES.length];theme(t);save('maison-mode',t);const n=id('toast');n.textContent=name;n.hidden=false;clearTimeout(toast);toast=setTimeout(()=>n.hidden=true,1500)};
+id('mode').onclick=()=>{const at=THEMES.findIndex(x=>x[0]===document.documentElement.dataset.theme),[t,name]=THEMES[(at+1)%THEMES.length];theme(t);try{sessionStorage.setItem('maison-look',t)}catch(e){}const n=id('toast');n.textContent=name;n.hidden=false;clearTimeout(toast);toast=setTimeout(()=>n.hidden=true,1500)};
 const open=()=>{id('sheet').hidden=false;document.body.style.overflow='hidden'};
 const close=()=>{id('sheet').hidden=true;document.body.style.overflow=''};
 id('sheet').onclick=e=>{if(e.target===id('sheet'))close()};
@@ -151,17 +212,19 @@ function showList(){
  const more=ideas(),extra=$('div','extra');
  if(more.length){extra.append($('p','tag','Not added yet · you may also like'));box.append(extra)}
  for(const[title,keys]of more){extra.append($('h4','',title));
-  for(const k of keys){const i=all[k],l=$('div','line sug');let pic;pic=$('img');pic.src=i.photo||'logo.png';pic.alt='';
+  for(const k of keys){const i=all[k],l=$('div','line sug');let pic;pic=$('img');pic.src=i.photo||'emblem.png';pic.alt='';pic.width=52;pic.height=52;
    const a=btn('','+ Add',()=>{const y=box.scrollTop;change(k,1);showList();box.scrollTop=y});a.setAttribute('aria-label','Add '+i.name);l.append(pic,$('span','',i.name),a);extra.append(l)}}
- const r=$('p');r.append(btn('','Back to menu',close),' ',btn('','Clear list',()=>{list={};save('maison-list',list);bar();close()}));box.append(r);open()}
-const nudged=new Set();let timer;
+ const stem=btn('stem','',()=>{wantStem=!wantStem;save('maison-stem',wantStem);const y=box.scrollTop;showList();box.scrollTop=y});stem.textContent=wantStem?'✓ A single stem, please (tap to remove)':'🌷 Add a single stem from Fleur Paradis';stem.setAttribute('aria-pressed',wantStem);mine.append(stem);
+ const r=$('p');r.append(btn('','Back to menu',close),' ',btn('','Clear list',()=>{list={};wantStem=false;save('maison-stem',false);save('maison-list',list);bar();close()}));box.append(r);open()}
+let wantStem=load('maison-stem',false);const nudged=new Set();let timer;
 function nudge(){const g=ideas()[0];if(!g||nudged.has(g[0]))return;nudged.add(g[0]);const k=g[1][0],n=id('nudge');n.textContent='';
  n.append($('span','','Lovely with it: '+all[k].name),btn('','Add',()=>{change(k,1);n.hidden=true}),btn('','✕',()=>n.hidden=true));n.lastChild.setAttribute('aria-label','No thanks');n.hidden=false;clearTimeout(timer);timer=setTimeout(()=>n.hidden=true,7000)}
 id('listbar').onclick=showList;
+function story(i){const box=id('box');box.textContent='';if(i.photo){const g=$('img');g.src=i.photo;g.alt=i.name;box.append(g)}box.append($('span','sub-fr','The story'),$('h2','',i.name),$('p','tale',i.story),btn('','Close',close));open()}
 function detail(i){const box=id('box');box.textContent='';const g=$('img');g.src=i.photo;g.alt=i.name;box.append(g,$('h2','',i.name));if(i.desc)box.append($('p','note',i.desc));box.append(btn('','Close',close));open()}
 function card(i,k,compact){
- const S=DATA.settings,big=S.largeCards&&!compact&&i.photo&&(i.favourite||(S.chefPicks&&i.chef)),a=$('article',(big?'big ':'')+(i.soldOut?'out':'')),t=$('div','t'),h=$('div','h');
- if(!compact){const g=$('img',i.photo?'':'ph');g.src=i.photo||'logo.png';g.alt=i.photo?i.name:'';g.loading='lazy';if(i.photo)g.onclick=()=>detail(i);a.append(g)}
+ const S=DATA.settings,big=S.largeCards&&!compact&&i.photo&&(i.favourite||(S.chefPicks&&i.chef)),a=$('article',(big?'big ':'')+(i.soldOut?'out':'')),t=$('div','t'),h=$('div','h');if(k)a.dataset.k=k;
+ if(!compact){const g=$('img',i.photo?'':'ph');g.src=i.photo||'emblem.png';g.alt=i.photo?i.name:'';g.width=84;g.height=84;g.loading='lazy';g.decoding='async';if(i.photo)g.onclick=()=>detail(i);a.append(g)}
  if(S.chefPicks&&i.chef)t.append($('span','chef',"Chef's recommendation"));
  h.append($('h3','',i.name+(i.favourite?' ⚜':'')));if(!compact)h.append($('span','pr',i.price));t.append(h);
  if(i.soldOut)t.append($('div','m','Back soon'));
@@ -169,20 +232,50 @@ function card(i,k,compact){
  if(i.diet){const v=$('span','vg',i.diet);v.title=i.diet==='VG'?'Vegan':'Vegetarian';v.setAttribute('aria-label',v.title);(d||h.firstChild).append(v)}
  if(i.allergens.length)t.append($('div','m','Contains '+i.allergens.join(', ')));
  if(i.mayContain)t.append($('div','m','May contain '+i.mayContain.join(', ')));
+ const pn=(DATA.pairings||{})[i.name],pk=pn&&!compact&&!i.soldOut&&keyOf(pn);
+ if(usable(pk)){const p=$('div','pair','Pairs with '+pn),b=btn('','+ Add',()=>{change(pk,1);b.textContent='✓'});b.setAttribute('aria-label','Add '+pn);p.append(b);t.append(p)}
+ if(i.story&&!compact)t.append(btn('tell','✦ Its story',()=>story(i)));
  a.append(t);
  let add;if(!i.soldOut){add=btn('add',compact?'+':'+ My list',()=>{change(k,1);nudge();add.textContent=compact?'✓':'✓ Added';setTimeout(()=>add.textContent=compact?'+':'+ My list',900)});add.setAttribute('aria-label','Add '+i.name+' to my list')}
  if(compact){const f=$('div','foot');f.append($('span','pr',i.price));if(add)f.append(add);a.append(f)}else if(add)t.append(add);
  return a}
+const FR={breakfast:'Le Petit Déjeuner',lunch:'Le Déjeuner & Dîner',drinks:'Les Boissons'};
+const keyOf=n=>Object.keys(all).find(k=>all[k].name===n);
+const usable=k=>k&&all[k]&&!all[k].soldOut&&passes(all[k]);
+function addBtn(k,label){const b=btn('add',label,()=>{change(k,1);b.textContent='✓ Added';setTimeout(()=>b.textContent=label,900)});b.setAttribute('aria-label','Add '+all[k].name+' to my list');return b}
+function special(){const box=id('plat');box.textContent='';const names=(DATA.specials||{})[NOW.theme]||[],k=names.map(keyOf).find(usable);
+ if(!k||current!==NOW.menu)return;const i=all[k],c=$('article','plat'),g=$('img'),t=$('div'),f=$('div','foot');g.src=i.photo||'emblem.png';g.alt='';
+ t.append($('p','script',NOW.theme==='apero'?'Drink of the moment':"Today's special"),$('h3','',i.name));if(i.desc)t.append($('p','d',i.desc));
+ if(i.allergens.length)t.append($('div','m','Contains '+i.allergens.join(', ')));f.append($('span','pr',i.price),addBtn(k,'+ My list'));t.append(f);c.append(g,t);box.append(c)}
+let lastPick=null;
+function endSpot(){document.body.classList.remove('spot');document.querySelectorAll('article.picked').forEach(x=>x.classList.remove('picked'));const bar=id('spbar');bar.classList.remove('on');clearTimeout(window._spt);setTimeout(()=>{if(!bar.classList.contains('on'))bar.textContent=''},600)}
+function surprise(){const pool=Object.keys(all).filter(k=>meta[k][0]===current&&usable(k)&&!['On the Side','Water'].includes(meta[k][1]));
+ if(!pool.length){toastMsg('Nothing to suggest. Try removing a filter.');return}
+ const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,pp=pool.length>1?pool.filter(x=>x!==lastPick):pool,k=pp[Math.floor(Math.random()*pp.length)];lastPick=k;
+ const i=all[k],bar=id('spbar');clearTimeout(window._spt);clearTimeout(window._sr);
+ document.querySelectorAll('article.picked').forEach(x=>x.classList.remove('picked'));
+ bar.textContent='';const kick=$('span','sk','Chosen for you'),nm=$('span','sn','…'),ds=$('span','sd',''),ac=$('div','sa');
+ ac.append(addBtn(k,'+ My list'),btn('','Another',surprise),btn('','\u2715',endSpot));ac.lastChild.setAttribute('aria-label','Close');
+ bar.append(kick,nm,ds,ac);bar.hidden=false;bar.classList.add('roll');requestAnimationFrame(()=>bar.classList.add('on'));
+ const names=pool.map(x=>all[x].name).sort(()=>Math.random()-.5).slice(0,5);let n=0;
+ const land=()=>{nm.classList.add('sw');setTimeout(()=>{nm.textContent=i.name+' \u00b7 '+i.price;ds.textContent=i.desc||'';nm.classList.remove('sw');bar.classList.remove('roll')},rm?0:180);
+  const el=document.querySelector('article[data-k="'+k.replace(/"/g,'\\"')+'"]');
+  if(el){document.body.classList.add('spot');el.classList.add('picked');scrollTo({top:Math.max(0,el.getBoundingClientRect().top+scrollY-Math.max(150,(innerHeight-el.offsetHeight-190)/2+60)),behavior:rm?'auto':'smooth'})}
+  window._spt=setTimeout(endSpot,14000)};
+ const tick=()=>{if(n>=names.length){land();return}nm.classList.add('sw');setTimeout(()=>{nm.textContent=names[n++];nm.classList.remove('sw');window._sr=setTimeout(tick,rm?0:260)},rm?0:160)};
+ rm?land():tick()}
+function toastMsg(t){const x=id('toast');x.textContent=t;x.hidden=false;clearTimeout(window._tt);window._tt=setTimeout(()=>x.hidden=true,2200)}
 function show(mid){
  const m=DATA.menus.find(x=>x.id===mid)||DATA.menus[0],main=id('main'),jump=id('jump');main.textContent='';jump.textContent='';current=m.id;
  document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===m.id));
- const n=only.size+avoid.size;id('fbtn').textContent=n?'Filter ('+n+')':'Filter';id('warn').hidden=!avoid.size;
+ const n=only.size+avoid.size;id('fbtn').textContent=n?'Diet & allergens ('+n+')':'Diet & allergens';id('warn').hidden=!avoid.size;
+ special();
  m.sections.forEach((s,x)=>{
   const items=s.items.filter(passes);if(!items.length)return;
   const sec=$('section');sec.id='s'+x;sec.append($('h2','',s.title));if(s.note)sec.append($('p','note',s.note));
   const box=$('div',s.compact?'grid':'');for(const i of items)box.append(card(i,m.id+'|'+i.name,s.compact));sec.append(box);main.append(sec);
   const b=btn('',s.title,()=>sec.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));b.dataset.s=sec.id;jump.append(b)});
- if(!main.children.length)main.append($('p','note','Nothing on this menu matches your filters. Try another menu tab or ask your server.'));
+ if(!main.querySelector('section'))main.append($('p','note','Nothing on this menu matches your filters. Try another menu tab or ask your server.'));
  spy()}
 function spy(){let on;document.querySelectorAll('#main section').forEach(s=>{if(!on||s.getBoundingClientRect().top<id('top').offsetHeight+40)on=s.id});
  document.querySelectorAll('#jump button').forEach(b=>{const a=b.dataset.s===on;if(a&&b.getAttribute('aria-pressed')!=='true')id('jump').scrollTo({left:b.offsetLeft-id('jump').offsetLeft-40});b.setAttribute('aria-pressed',a)})}
@@ -223,11 +316,12 @@ getMenu().then(d=>{
  const chip=(box,label,v,set)=>{const b=btn('',label,()=>{set.has(v)?set.delete(v):set.add(v);b.setAttribute('aria-pressed',set.has(v));show(current)});b.setAttribute('aria-pressed','false');id(box).append(b)};
  for(const k in TESTS)if(k!=="Chef's picks"||d.settings.chefPicks)chip('show',k,k,only);
  for(const a of ['gluten','dairy','egg','nuts','fish','shellfish or molluscs','soy','sesame','mustard','celery','sulphites'])chip('avoid',a[0].toUpperCase()+a.slice(1),a,avoid);
+ id('surprise').onclick=surprise;
  id('clear').onclick=()=>{only.clear();avoid.clear();document.querySelectorAll('.chips button').forEach(b=>b.setAttribute('aria-pressed','false'));show(current)};
  id('done').onclick=()=>{id('filters').hidden=true;id('fbtn').setAttribute('aria-expanded','false');scrollTo(0,0)};
  id('fbtn').onclick=()=>{const f=id('filters');f.hidden=!f.hidden;id('fbtn').setAttribute('aria-expanded',!f.hidden);if(!f.hidden)scrollTo(0,0)};
- const route=()=>{const h=location.hash.slice(1);const m=d.menus.some(x=>x.id===h)?h:current||(hour<12?'breakfast':'lunch');show(m);if(h==='staff')staff()};
+ const route=()=>{const h=location.hash.slice(1);const m=d.menus.some(x=>x.id===h)?h:current||NOW.menu;show(m);if(h==='staff')staff()};
  const fit=()=>document.documentElement.style.setProperty('--top',id('top').offsetHeight+'px');fit();addEventListener('resize',fit);
  route();bar();addEventListener('hashchange',route);
 }).catch(()=>{id('main').textContent='The menu did not load. Please refresh, or ask your server for a printed menu.'});
-</script></body></html>
+</script><script>if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>
